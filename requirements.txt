@@ -1,0 +1,19 @@
+# Core
+streamlit
+python-dotenv
+PyYAML
+
+# PDF Parsing
+PyMuPDF
+
+# Embeddings & Similarity
+sentence-transformers
+scikit-learn
+torch
+
+# Google Gemini API
+google-generativeai
+
+# Utilities
+numpy
+pandas
